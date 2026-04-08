@@ -1,0 +1,52 @@
+.quiz-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #3f6f5a;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+  color: #eafaf1;
+  position: fixed;
+  bottom: -100%; /* Start off-screen */
+  left: 0;
+  width: 100%;
+  transition: bottom 0.5s ease-in-out; /* Smooth slide-in animation */
+}
+
+.bulb-icon {
+  width: 30px;
+  height: 30px;
+  transform: translateY(-20px);
+}
+
+.quiz-footer.active {
+  bottom: 0; /* Slide into view */
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.status {
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.explanation {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.next-btn {
+  background-color: #3ef2c5;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}

@@ -1,0 +1,95 @@
+.scoreboard-container {
+  min-height: 100vh;
+  width: 100%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  color: white;
+}
+
+.scoreboard-title {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: rgb(36, 36, 36);
+  padding-bottom: 50px;
+}
+
+.score-message {
+  margin-bottom: 60px;
+  color: black;
+}
+
+.scoreboard-info p {
+  color: black;
+  margin: 6px 0;
+}
+
+.score-display {
+  background-color: #0b7a0b;
+  padding: 10px 70px;
+  border-radius: 2px;
+  margin: 20px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.scoreboard-actions {
+  display: flex;
+  justify-content: flex-end;
+  /* align-items: end; */
+  gap: 16px;
+}
+
+.btn {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn.retry {
+  background-color: #2ef5c7;
+  border: solid 1px #0bc4a4;
+}
+
+.btn.close {
+  background-color: #d6ecff;
+  border: solid 1px #7fbfdb;
+}
+
+@media screen and (max-width: 600px) {
+  .scoreboard-container {
+    padding: 20px;
+  }
+
+  .scoreboard-title {
+    font-size: 22px;
+    margin-bottom: 15px;
+    padding-bottom: 30px;
+  }
+
+  .score-message {
+    margin-bottom: 40px;
+  }
+
+  .score-display {
+    padding: 8px 50px;
+    font-size: 16px;
+  }
+
+  .scoreboard-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+  }
+}

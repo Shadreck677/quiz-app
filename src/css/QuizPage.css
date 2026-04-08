@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.quiz-container {
+  max-width: 800px;
+  margin: 50px auto;
+  text-align: center;
+  padding: 20px;
+}
+
+.timer-section {
+  margin-bottom: 30px;
+  font-size: 1.5rem;
+  text-decoration: #3b82f6;
+}
+
+.question-text {
+  margin-bottom: 30px;
+  /* font-weight: 15px; */
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two columns */
+  gap: 20px;
+}
+
+.option-button {
+  background: white;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 20px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.option-button:hover {
+  background-color: #f3f4f6;
+  border-color: #3b82f6;
+}
+
+.timer-section {
+  color: rgb(88, 87, 87);
+}
+
+@media screen and (max-width: 600px) {
+  .options-grid {
+    grid-template-columns: 1fr; /* Stack options on small screens */
+  }
+  .question-text {
+    font-size: 19.2px;
+  }
+  .timer-section {
+    font-size: 19.2px;
+  }
+  .option-button {
+    font-size: 19.2px;
+    padding: 15px 30px;
+    width: 450px; /* Adjusted width to reduce size */
+    margin: 0 auto; /* Centered the buttons */
+  }
+}
