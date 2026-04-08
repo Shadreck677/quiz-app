@@ -1,16 +1,33 @@
-# React + Vite
+# Quiz App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A dynamic, interactive quiz application built with modern web technologies. Test your knowledge with an engaging and user-friendly interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- 📝 **Interactive Questions** - Multiple choice questions with instant feedback
+- 🎯 **Score Tracking** - Real-time score calculation and results display
+- 🎨 **Responsive Design** - Works seamlessly on desktop, tablet, and mobile devices
+- ⚡ **Fast Performance** - Lightweight and quick-loading application
+- 🔄 **Retake Quiz** - Users can retake quizzes to improve their scores
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **JavaScript** (73.5%) - Core application logic
+- **CSS** (25.1%) - Styling and responsive design
+- **HTML** (1.4%) - Markup structure
+- **Vite** - Fast build tool and development server
+- **React** - UI framework for interactive components
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js (v14 or higher)
+- npm or yarn package manager
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/Shadreck677/quiz-app.git
+cd quiz-app
